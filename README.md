@@ -43,10 +43,25 @@ Users can upload an image or capture one live via webcam. The system returns the
 ## Installation & Running Locally
 
 1. Clone the repository
-```bash
+````bash
 git clone https://github.com/YOUR_USERNAME/AI-Based-Smart-Waste-Management-Classification-System.git
 cd AI-Based-Smart-Waste-Management-Classification-System
+````
 
 2. Create virtual environment (recommended)
+```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
+```
+
+3. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application
+```bash
+streamlit run app.py
+```
+
+The app will open in your browser locally.
