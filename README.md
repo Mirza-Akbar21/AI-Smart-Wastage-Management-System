@@ -46,3 +46,7 @@ Users can upload an image or capture one live via webcam. The system returns the
 ```bash
 git clone https://github.com/YOUR_USERNAME/AI-Based-Smart-Waste-Management-Classification-System.git
 cd AI-Based-Smart-Waste-Management-Classification-System
+
+2. Create virtual environment (recommended)
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
