@@ -196,4 +196,4 @@ elif page == "Admin Panel":
 
 # ===================== FOOTER =====================
 st.markdown("---")
-st.caption("Mirza Akbar Ali Baig | BC220409098 | CS619 Final Year Project")
+st.caption("Mirza Akbar Ali Baig | Final Year Project")
